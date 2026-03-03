@@ -1,0 +1,21 @@
+# Подключение к эмулятору
+emulator:
+  host: "127.0.0.1"
+  port: 5555
+
+# Pacer
+pacer:
+  apk_url: "https://d-ru.apkpure.com/b/APK/cc.pacer.androidapp?version=latest"
+
+  email: ""
+  password: ""
+
+# Пробежка
+run:
+  duration: 35
+  speed_kmh: 15.0
+  gps_interval_sec: 2
+
+# Маршруты
+routes:
+  target_length_km: 1.0

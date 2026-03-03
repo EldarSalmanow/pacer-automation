@@ -1,0 +1,5 @@
+APK_FILE_PATH = 'apk/pacer.apk'
+CONFIG_FILE_PATH = 'config.yaml'
+ROUTES_PATH = 'routes'
+PATHS_PATH = ROUTES_PATH + '/paths'
+TEMPLATES_PATH = ROUTES_PATH + '/templates'

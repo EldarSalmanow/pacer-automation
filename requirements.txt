@@ -1,0 +1,13 @@
+# Pacer Automation
+# Python 3.10+
+
+# UI automation on Android
+uiautomator2>=3.0.0
+adbutils>=2.0.0
+
+# Config and env
+python-dotenv>=1.0.0
+PyYAML>=6.0
+
+# Optional: download APK by URL
+requests>=2.28.0
